@@ -14,7 +14,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Eu construo sistemas web de ponta a ponta, do banco de dados à tela, com TypeScript, Next.js e muitos testes automatizados.
+Eu construo sistemas web de ponta a ponta, do banco de dados à tela, com TypeScript, Next.js e o método TDD.
 
 Sou fundador da **GT System**, uma pequena empresa de software em que desenvolvo sistemas sob medida e automações com IA para clientes reais, junto com meu sócio Gabriel. Gosto de software que pessoas de verdade usam todo dia, e me importo que ele continue correto quando o movimento aumenta.
 
