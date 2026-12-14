@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About me
 
-I build web systems end to end, from the database to the screen, with TypeScript, Next.js and a lot of automated tests.
+I build web systems end to end, from the database to the screen, with TypeScript, Next.js and the TDD method.
 
 I'm the founder of **GT System**, a small software company where I build custom systems and AI automations for real clients, together with my partner Gabriel. I like software that real people use every day, and I care about it staying correct when things get busy.
 
