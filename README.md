@@ -68,7 +68,7 @@ Only what I have used in real projects.
 
 | Project | What it is |
 |---|---|
-| 🍔 [**Cafetto Eventos**](https://github.com/TkAbreu/cafetto-eventos-showcase) · [live](https://REPLACE-WITH-RESERVATION-LINK) | Event reservations by shift with Pix payment, an admin panel and a table-combination engine. Next.js, Prisma, PostgreSQL, Docker, CI. The code is private (client project), so the repository describes the architecture and decisions. |
+| 🍔 [**Cafetto Eventos**](https://github.com/TkAbreu/cafetto-eventos-showcase) · [live](https://reservas.cafettocompany.com/) | Event reservations by shift with Pix payment, an admin panel and a table-combination engine. Next.js, Prisma, PostgreSQL, Docker, CI. The code is private (client project), so the repository describes the architecture and decisions. |
 | 🛒 **Gym equipment marketplace** | A marketplace with Stripe checkout and real-time chat, built with my partner Gabriel. Private client project. |
 | 🤖 **Lívia, AI receptionist** | A WhatsApp assistant that answers, qualifies and books appointments, using n8n, the Claude API and a CRM. Private client project. |
 | 🚗 [**thkcarros**](https://github.com/TkAbreu/thkcarros) | Public repository. |
