@@ -2,7 +2,7 @@
 
 # Hi, I'm Tharick 👋
 
-**Full Stack JavaScript Developer · Founder of GT System**
+**Full Stack Developer · TypeScript, React, Next.js, Node.js**
 
 📍 Taubaté-SP, Brazil &nbsp;·&nbsp; 📫 [tharickabreu16@gmail.com](mailto:tharickabreu16@gmail.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/tharick-abreu-836aa33ab/)
 
@@ -95,9 +95,6 @@ I'm open to **remote or hybrid** opportunities.
 - Cisco Networking Academy: **JavaScript Essentials 1** (Aug 2025) and **JavaScript Essentials 2** (Dec 2025)
 - Cisco Networking Academy: **Linux Essentials** (Aug 2025)
 - IBM SkillsBuild: **AI Fundamentals** (Dec 2025)
-- Goethe-Institut: German
-
-**📚 Learning now:** backend with Node.js and Docker, and programming logic in C.
 
 ---
 
