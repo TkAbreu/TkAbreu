@@ -98,17 +98,6 @@ I'm open to **remote or hybrid** opportunities.
 
 ---
 
-## 📊 GitHub stats
-
-<div align="center">
-
-![Tharick's GitHub stats](https://github-readme-stats.vercel.app/api?username=TkAbreu&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TkAbreu&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
 <div align="center">
 
 **Let's talk:** [LinkedIn](https://www.linkedin.com/in/tharick-abreu-836aa33ab/) · [E-mail](mailto:tharickabreu16@gmail.com)
